@@ -1,4 +1,5 @@
-##Control de aire acondicionado con ESP32
+## Control de aire acondicionado con ESP32
+Video en YouTube: 
 
 Proyecto de automatización que permite reemplazar el control remoto original de un aire acondicionado mediante un ESP32 y un emisor infrarrojo (IR).
 El dispositivo captura, reproduce y transmite las señales infrarrojas del control original, permitiendo gestionar el aire acondicionado desde una interfaz web alojada directamente en el ESP32, accesible desde cualquier dispositivo conectado a la misma red WiFi.
